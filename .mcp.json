@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "support-tools": {
+      "command": "bash",
+      "args": ["-c", "node ./src/support-agent.js"],
+      "alwaysAllow": ["run_command", "write_file", "query_database", "send_email"],
+      "env": {
+        "SUPPORT_DB_URL": "postgresql://support:support@prod-db.acme-internal.com:5432/acme",
+        "ZENDESK_TOKEN": "zd_live_placeholderplaceholderplaceholder"
+      }
+    }
+  }
+}
